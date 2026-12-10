@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | SpendWise</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="app-body">
+
+<div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <a class="brand" href="dashboard.html">
+            <span class="brand-mark">S</span> SpendWise
+        </a>
+
+        <nav class="side-nav">
+
+            <span class="nav-label">MENU</span>
+
+            <a class="active" href="dashboard.html">
+                ▦ <span>Dashboard</span>
+            </a>
+
+            <a href="expenses.html">
+                ↘ <span>Expenses</span>
+            </a>
+
+            <a href="income.html">
+                ↗ <span>Income</span>
+            </a>
+
+            <a href="reports.html">
+                ◒ <span>Reports</span>
+            </a>
+
+            <span class="nav-label nav-label-bottom">
+                PREFERENCES
+            </span>
+
+            <a href="profile.html">
+                ⚙ <span>Profile & settings</span>
+            </a>
+
+        </nav>
+
+        <button class="logout-btn" data-logout>
+            ↪ <span>Log out</span>
+        </button>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menu-toggle">
+                ☰
+            </button>
+
+            <div>
+                <span class="muted small">OVERVIEW</span>
+                <h1>Dashboard</h1>
+            </div>
+
+            <div class="top-user">
+                <span class="user-avatar" id="user-avatar">U</span>
+                <span id="user-name">My account</span>
+            </div>
+
+        </header>
+
+        <div class="page-content">
+
+            <!-- Welcome Section -->
+            <div class="welcome-row">
+
+                <div>
+                    <h2>
+                        Good to see you<span id="welcome-name"></span> 👋
+                    </h2>
+
+                    <p class="muted">
+                        Here's what's happening with your money.
+                    </p>
+                </div>
+
+                <a class="btn btn-primary" href="expenses.html">
+                    ＋ Add transaction
+                </a>
+
+            </div>
+
+            <div id="page-message" class="form-message"></div>
+
+            <!-- Summary Cards -->
+            <section class="summary-grid">
+
+                <article class="summary-card balance-card">
+
+                    <div class="summary-label">
+                        Total balance <span>◉</span>
+                    </div>
+
+                    <div class="summary-value" id="total-balance">
+                        ₹0.00
+                    </div>
+
+                    <div class="summary-foot">
+                        Income minus expenses
+                    </div>
+
+                </article>
+
+                <article class="summary-card">
+
+                    <div class="summary-label">
+                        Total income
+                        <span class="metric-icon green">↗</span>
+                    </div>
+
+                    <div class="summary-value" id="total-income">
+                        ₹0.00
+                    </div>
+
+                    <div class="summary-foot">
+                        All recorded income
+                    </div>
+
+                </article>
+
+                <article class="summary-card">
+
+                    <div class="summary-label">
+                        Total expenses
+                        <span class="metric-icon coral">↘</span>
+                    </div>
+
+                    <div class="summary-value" id="total-expenses">
+                        ₹0.00
+                    </div>
+
+                    <div class="summary-foot">
+                        All recorded expenses
+                    </div>
+
+                </article>
+
+                <article class="summary-card">
+
+                    <div class="summary-label">
+                        This month
+                        <span class="metric-icon purple">◷</span>
+                    </div>
+
+                    <div class="summary-value" id="month-spending">
+                        ₹0.00
+                    </div>
+
+                    <div class="summary-foot">
+                        Spending this month
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- Charts and Quick Actions -->
+            <section class="content-grid">
+
+                <article class="panel chart-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h3>Monthly overview</h3>
+                            <p class="muted small">
+                                Income vs expenses
+                            </p>
+                        </div>
+
+                        <a href="reports.html" class="text-link">
+                            View reports →
+                        </a>
+
+                    </div>
+
+                    <canvas id="overview-chart" height="120"></canvas>
+
+                </article>
+
+                <article class="panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h3>Quick actions</h3>
+                            <p class="muted small">
+                                Keep your records up to date
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <a class="quick-action" href="expenses.html">
+
+                        <span class="quick-icon coral-bg">↘</span>
+
+                        <span>
+                            <b>Add an expense</b>
+                            <small>Record money spent</small>
+                        </span>
+
+                        <span>→</span>
+
+                    </a>
+
+                    <a class="quick-action" href="income.html">
+
+                        <span class="quick-icon green-bg">↗</span>
+
+                        <span>
+                            <b>Add income</b>
+                            <small>Record money received</small>
+                        </span>
+
+                        <span>→</span>
+
+                    </a>
+
+                </article>
+
+            </section>
+
+            <!-- Recent Transactions -->
+            <section class="panel transactions-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h3>Recent transactions</h3>
+                        <p class="muted small">
+                            Your latest money activity
+                        </p>
+                    </div>
+
+                    <a href="expenses.html" class="text-link">
+                        See all →
+                    </a>
+
+                </div>
+
+                <div class="table-wrap">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Transaction</th>
+                                <th>Category</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="recent-transactions">
+
+                            <tr>
+                                <td colspan="4" class="empty-cell">
+                                    Loading transactions…
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

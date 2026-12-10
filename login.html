@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Log in | SpendWise</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body class="auth-page">
+
+    <a class="brand auth-brand" href="index.html">
+        <span class="brand-mark">S</span> SpendWise
+    </a>
+
+    <main class="auth-shell">
+
+        <section class="auth-aside">
+            <span class="eyebrow">WELCOME BACK</span>
+
+            <h1>Your finances are waiting.</h1>
+
+            <p>
+                Pick up where you left off and keep your money goals
+                moving forward.
+            </p>
+
+            <div class="aside-decoration">₹</div>
+        </section>
+
+        <section class="auth-panel">
+
+            <div class="auth-form-wrap">
+
+                <span class="eyebrow">YOUR ACCOUNT</span>
+
+                <h2>Log in to SpendWise</h2>
+
+                <p class="muted">
+                    Enter your details to access your dashboard.
+                </p>
+
+                <div
+                    id="form-message"
+                    class="form-message"
+                    role="alert">
+                </div>
+
+                <form id="login-form" novalidate>
+
+                    <label for="identity">
+                        Email or username
+                    </label>
+
+                    <input
+                        id="identity"
+                        name="identity"
+                        autocomplete="username"
+                        placeholder="you@example.com"
+                        required
+                    >
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <div class="password-wrap">
+
+                        <input
+                            id="password"
+                            name="password"
+                            type="password"
+                            autocomplete="current-password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <button
+                            class="show-password"
+                            type="button"
+                            data-toggle-password="password">
+                            Show
+                        </button>
+
+                    </div>
+
+                    <button
+                        class="btn btn-primary btn-block"
+                        type="submit">
+                        Log in
+                    </button>
+
+                </form>
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <a href="register.html">Create one</a>
+                </p>
+
+                <a class="back-link" href="index.html">
+                    ← Back to home
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

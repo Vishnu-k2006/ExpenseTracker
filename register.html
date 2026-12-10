@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create account | SpendWise</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body class="auth-page">
+
+    <a class="brand auth-brand" href="index.html">
+        <span class="brand-mark">S</span> SpendWise
+    </a>
+
+    <main class="auth-shell">
+
+        <section class="auth-aside">
+
+            <span class="eyebrow">A FRESH START</span>
+
+            <h1>
+                Build better money habits,
+                one day at a time.
+            </h1>
+
+            <p>
+                Know where your money goes and make every decision count.
+            </p>
+
+            <div class="aside-decoration">✳</div>
+
+        </section>
+
+        <section class="auth-panel">
+
+            <div class="auth-form-wrap">
+
+                <span class="eyebrow">GET STARTED</span>
+
+                <h2>Create your account</h2>
+
+                <p class="muted">
+                    It only takes a minute.
+                </p>
+
+                <div
+                    id="form-message"
+                    class="form-message"
+                    role="alert">
+                </div>
+
+                <form id="register-form" novalidate>
+
+                    <label for="fullName">Full name</label>
+
+                    <input
+                        id="fullName"
+                        name="fullName"
+                        placeholder="Your full name"
+                        required
+                    >
+
+                    <label for="username">Username</label>
+
+                    <input
+                        id="username"
+                        name="username"
+                        autocomplete="username"
+                        placeholder="Choose a username"
+                        required
+                    >
+
+                    <label for="email">Email address</label>
+
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        placeholder="you@example.com"
+                        required
+                    >
+
+                    <label for="password">Password</label>
+
+                    <div class="password-wrap">
+
+                        <input
+                            id="password"
+                            name="password"
+                            type="password"
+                            autocomplete="new-password"
+                            placeholder="At least 8 characters"
+                            required
+                        >
+
+                        <button
+                            class="show-password"
+                            type="button"
+                            data-toggle-password="password">
+                            Show
+                        </button>
+
+                    </div>
+
+                    <label for="confirmPassword">
+                        Confirm password
+                    </label>
+
+                    <input
+                        id="confirmPassword"
+                        name="confirmPassword"
+                        type="password"
+                        autocomplete="new-password"
+                        placeholder="Enter password again"
+                        required
+                    >
+
+                    <button
+                        class="btn btn-primary btn-block"
+                        type="submit">
+                        Create account
+                    </button>
+
+                </form>
+
+                <p class="auth-switch">
+                    Already registered?
+                    <a href="login.html">Log in</a>
+                </p>
+
+                <a class="back-link" href="index.html">
+                    ← Back to home
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>
