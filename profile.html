@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | SpendWise</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="app-body">
+    <div class="app-layout">
+
+        <aside class="sidebar" id="sidebar">
+            <a class="brand" href="dashboard.html">
+                <span class="brand-mark">S</span> SpendWise
+            </a>
+
+            <nav class="side-nav">
+                <span class="nav-label">MENU</span>
+
+                <a href="dashboard.html">
+                    ▦ <span>Dashboard</span>
+                </a>
+
+                <a href="expenses.html">
+                    ↘ <span>Expenses</span>
+                </a>
+
+                <a href="income.html">
+                    ↗ <span>Income</span>
+                </a>
+
+                <a href="reports.html">
+                    ◒ <span>Reports</span>
+                </a>
+
+                <span class="nav-label nav-label-bottom">
+                    PREFERENCES
+                </span>
+
+                <a class="active" href="profile.html">
+                    ⚙ <span>Profile & settings</span>
+                </a>
+            </nav>
+
+            <button class="logout-btn" data-logout>
+                ↪ <span>Log out</span>
+            </button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <button class="menu-toggle" id="menu-toggle">☰</button>
+
+                <div>
+                    <span class="muted small">PREFERENCES</span>
+                    <h1>Profile & settings</h1>
+                </div>
+
+                <div class="top-user">
+                    <span class="user-avatar" id="user-avatar">U</span>
+                    <span id="user-name">My account</span>
+                </div>
+            </header>
+
+            <div class="page-content profile-page">
+
+                <div>
+                    <h2>Personal information</h2>
+                    <p class="muted">
+                        Update the details associated with your account.
+                    </p>
+                </div>
+
+                <div id="page-message" class="form-message"></div>
+
+                <section class="panel">
+                    <form id="profile-form" class="profile-form">
+
+                        <div class="profile-avatar" id="profile-avatar">
+                            U
+                        </div>
+
+                        <div class="form-grid">
+
+                            <div>
+                                <label for="fullName">Full name</label>
+                                <input id="fullName" required>
+                            </div>
+
+                            <div>
+                                <label for="username">Username</label>
+                                <input id="username" required>
+                            </div>
+
+                            <div class="full-span">
+                                <label for="email">Email address</label>
+                                <input
+                                    id="email"
+                                    type="email"
+                                    required
+                                >
+                            </div>
+
+                        </div>
+
+                        <button class="btn btn-primary" type="submit">
+                            Save changes
+                        </button>
+
+                    </form>
+                </section>
+
+                <section class="panel">
+                    <h3>Account security</h3>
+
+                    <p class="muted small">
+                        Password changes depend on the authentication API
+                        supported by your backend.
+                    </p>
+
+                    <p class="small">
+                        Ask Person B to confirm whether a change-password
+                        endpoint is available before enabling this feature.
+                    </p>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>
